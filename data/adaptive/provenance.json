@@ -1,0 +1,38 @@
+[
+  {
+    "file": "data/adaptive/adaptive_b0.41_0.41_seed1103_T20000_h0.20.npz",
+    "source": "output/manuscript_nov3_benchmarks/adaptive_b0.41_0.41_seed1103_T20000_h0.20.npz",
+    "sha256": "b061d2f0db7872fca6f810806cc473dd041a426ef2fbaafb43b620dd0e669380",
+    "bytes": 7072568
+  },
+  {
+    "file": "data/adaptive/adaptive_peak_labels_seed1103.npz",
+    "source": "output/manuscript_nov3_benchmarks/adaptive_peak_labels_seed1103.npz",
+    "sha256": "6079b757c0277c53732c09c31a0f5c619411e66cac815a521c81fa4b7c774557",
+    "bytes": 3054
+  },
+  {
+    "file": "data/adaptive/adaptive_b0.41_0.41_seed1104_T20000_h0.20.npz",
+    "source": "output/manuscript_nov3_benchmarks/adaptive_b0.41_0.41_seed1104_T20000_h0.20.npz",
+    "sha256": "5e529e4c903b7b19075af7d4e4295270f473723c319dc90070c6d98532178921",
+    "bytes": 7118540
+  },
+  {
+    "file": "data/adaptive/adaptive_peak_labels_seed1104.npz",
+    "source": "output/manuscript_nov3_benchmarks/adaptive_peak_labels_seed1104.npz",
+    "sha256": "ce83b71e23bd89bad16c5f7bd531210827b917a0ca7990041eca0371833e872b",
+    "bytes": 2956
+  },
+  {
+    "file": "data/adaptive/adaptive_b0.41_0.41_seed1105_T20000_h0.20.npz",
+    "source": "output/manuscript_nov3_benchmarks/adaptive_b0.41_0.41_seed1105_T20000_h0.20.npz",
+    "sha256": "54b95422bca2d5514220ca2505612bad2d6565b0b06c33b40ae24efcfe968810",
+    "bytes": 7094352
+  },
+  {
+    "file": "data/adaptive/adaptive_peak_labels_seed1105.npz",
+    "source": "output/manuscript_nov3_benchmarks/adaptive_peak_labels_seed1105.npz",
+    "sha256": "13f4942799c03a8c11592410fa29bf089d7091440a384f1a3f1764e0ea1f5e4f",
+    "bytes": 2989
+  }
+]

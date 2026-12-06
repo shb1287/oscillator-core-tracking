@@ -1,0 +1,13 @@
+{
+  "title": "Tracking oscillator identities to separate group persistence from member turnover in coupled systems: reproduction code and analysis inputs",
+  "version": "1.1.0",
+  "prepared_date": "2026-12-06",
+  "submission_file_hashes_sha256": {
+    "main.tex": "fe236613516f089b7f908d6dad8d433dbc5539afbabbaf7330471f75b53e9fac",
+    "manuscript.pdf": "a8f6741714401af14bd60bcd082dcf11ead27c40e4a12f9e478d1121a5162600",
+    "supplement.pdf": "78f31208425aa7bbfdfa5ee8676eacd062d5f42a455605d41de0757356b03738"
+  },
+  "original_scn_dataset": "https://github.com/johnabel/scn-resynchronization-data-2016/tree/c835ba14ceabfea6407433b51b16b4613e3778c8",
+  "code_license": "MIT",
+  "license_file": "LICENSE"
+}

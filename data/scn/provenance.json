@@ -1,0 +1,62 @@
+{
+  "original_data_repository": "https://github.com/johnabel/scn-resynchronization-data-2016/tree/c835ba14ceabfea6407433b51b16b4613e3778c8",
+  "scope": "Derived Hilbert and peak phases, their observation masks, and baseline Hilbert core reference assignments. The original authors archive the fluorescence and coordinate files.",
+  "phase_implementation_original_sha256": "e638cc39ac283937e6ff89e3201d32fa71a2b1fe07a40c0ff53272b0a02b53f2",
+  "recordings": [
+    {
+      "recording": "SCN1",
+      "source_processed_file": "초고11월4일/scn_membership_dynamics_20261105/population_SCN1.npz",
+      "source_processed_sha256": "db03452488a96c53957b14d476205b0114e888d6d42920d1b9447ea34bbe7a82",
+      "packaged_file": "data/scn/SCN1.npz",
+      "packaged_sha256": "3dfb9d2f594425b64f9c6c5991a29686f8101ef3c0edcb74a328fcb5fb22e47d",
+      "original_csv_member": "scn-resynchronization-data-2016-master/full_time_trajectories/scn1_full_data.csv",
+      "original_csv_sha256": "e025d73d71a29e5eccde1eb0dbdde81017f0e192711e0c1c167ff0ada89b327e",
+      "original_full_phase_cache": "output/scn_identity_pilot_20261031/phase_cache.npz",
+      "original_full_phase_cache_sha256": "28cb25b5076ea78cb64d7e686d73e090ee9b9f6f425ebf328c8a360ecb62c28a"
+    },
+    {
+      "recording": "SCN2",
+      "source_processed_file": "초고11월4일/scn_membership_dynamics_20261105/population_SCN2.npz",
+      "source_processed_sha256": "27a815650dbed85bd6880931c942eabc2a515cdff79c2316fb23c17855c99f7b",
+      "packaged_file": "data/scn/SCN2.npz",
+      "packaged_sha256": "dd4f50f5415b77477af0404068f25e8a9dda6f90288bd15c451516f176c3eb27",
+      "original_csv_member": "scn-resynchronization-data-2016-master/full_time_trajectories/scn2_full_data.csv",
+      "original_csv_sha256": "e06c3dd5f159e1ca1e1bec8df6ba611279cabe756eafa2449d3429fdde2aa29d",
+      "original_full_phase_cache": "output/v0_scn_rossler_comparison_20261103/states/SCN2_phase.npz",
+      "original_full_phase_cache_sha256": "091ea98fc783d6ae50b85c4298fec52393544bd4c6c2d10b757a5dc65d142ed1"
+    },
+    {
+      "recording": "SCN3",
+      "source_processed_file": "초고11월4일/scn_membership_dynamics_20261105/population_SCN3.npz",
+      "source_processed_sha256": "697c6fe8ba331bb62b25c00888f3caa81071452a51fa4bbc6f0902ab076ceb68",
+      "packaged_file": "data/scn/SCN3.npz",
+      "packaged_sha256": "1360dc5bf1450054aba3974abaeeb152458256668276e4ce84b873db59492b78",
+      "original_csv_member": "scn-resynchronization-data-2016-master/full_time_trajectories/scn3_full_data.csv",
+      "original_csv_sha256": "d915a84ad1576844232379d7687a98482bb715cd484282116244ae9c27617b88",
+      "original_full_phase_cache": "output/v0_scn_rossler_comparison_20261103/states/SCN3_phase.npz",
+      "original_full_phase_cache_sha256": "20c062f3801c51ef41aae093ac807d29725cd4b33bd1b3d0ab0d5d4bcc9cc67d"
+    },
+    {
+      "recording": "SCN4",
+      "source_processed_file": "초고11월4일/scn_membership_dynamics_20261105/population_SCN4.npz",
+      "source_processed_sha256": "299bac7396832680f63720c96b2cff3a39fb4e6306d10edefb695ddd9fd74f31",
+      "packaged_file": "data/scn/SCN4.npz",
+      "packaged_sha256": "5255b55fb8c0a3b72cd520a6739765fe4a958c292fca2ea7b46fbb92322461a8",
+      "original_csv_member": "scn-resynchronization-data-2016-master/full_time_trajectories/scn4_full_data.csv",
+      "original_csv_sha256": "68fc53111e2781dfbf0be3558d4b0af74f3e607dab59a769214d817dd533f9b3",
+      "original_full_phase_cache": "output/v0_scn_rossler_comparison_20261103/states/SCN4_phase.npz",
+      "original_full_phase_cache_sha256": "0d076324594a78ce646b5667fcba7cd7ad9fd897de5d323cf24cbdb87b27653d"
+    },
+    {
+      "recording": "SCN5",
+      "source_processed_file": "초고11월4일/scn_membership_dynamics_20261105/population_SCN5.npz",
+      "source_processed_sha256": "7ca7bb3e924956cc06b8bc60788464d2708a90ee1267798a4eb152b7a3eb7f0a",
+      "packaged_file": "data/scn/SCN5.npz",
+      "packaged_sha256": "ed1b6bf60a576fa1d054b484f152f04999abe06d004922a70631a374be38e038",
+      "original_csv_member": "scn-resynchronization-data-2016-master/full_time_trajectories/scn5_full_data.csv",
+      "original_csv_sha256": "f4a26acdc0a50e6894ccb92d37efe3a3269cf65a0d86e5bb02d0494b63053656",
+      "original_full_phase_cache": "output/v0_scn_rossler_comparison_20261103/states/SCN5_phase.npz",
+      "original_full_phase_cache_sha256": "552ced66b0d82931d22a75e6dcad88e3958623cf48d4a1be010c3a23a5d27b46"
+    }
+  ]
+}

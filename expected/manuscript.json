@@ -1,0 +1,187 @@
+{
+  "source": "Final manuscript, Figure 5 and Table B.1. Published appendix percentages are rounded to one decimal.",
+  "scn_baseline": [
+    {
+      "recording": "SCN1",
+      "duration_h": 96,
+      "initial": 300,
+      "final": 291,
+      "continuous": 199,
+      "bg_return": 33,
+      "u_only_return": 8,
+      "final_bg": 60,
+      "final_u": 0,
+      "new_from_bg": 48,
+      "new_from_u": 3
+    },
+    {
+      "recording": "SCN2",
+      "duration_h": 96,
+      "initial": 209,
+      "final": 209,
+      "continuous": 141,
+      "bg_return": 30,
+      "u_only_return": 0,
+      "final_bg": 35,
+      "final_u": 3,
+      "new_from_bg": 37,
+      "new_from_u": 1
+    },
+    {
+      "recording": "SCN3",
+      "duration_h": 96,
+      "initial": 279,
+      "final": 240,
+      "continuous": 194,
+      "bg_return": 32,
+      "u_only_return": 0,
+      "final_bg": 53,
+      "final_u": 0,
+      "new_from_bg": 14,
+      "new_from_u": 0
+    },
+    {
+      "recording": "SCN4",
+      "duration_h": 96,
+      "initial": 149,
+      "final": 132,
+      "continuous": 64,
+      "bg_return": 21,
+      "u_only_return": 12,
+      "final_bg": 13,
+      "final_u": 39,
+      "new_from_bg": 10,
+      "new_from_u": 25
+    },
+    {
+      "recording": "SCN5",
+      "duration_h": 96,
+      "initial": 133,
+      "final": 163,
+      "continuous": 78,
+      "bg_return": 22,
+      "u_only_return": 19,
+      "final_bg": 7,
+      "final_u": 7,
+      "new_from_bg": 12,
+      "new_from_u": 32
+    }
+  ],
+  "appendix_b": [
+    {
+      "recording": "SCN1",
+      "duration_h": [
+        96,
+        96
+      ],
+      "final_persistent_fraction": [
+        57.6,
+        73.9
+      ],
+      "endpoint_shared_fraction": [
+        72.3,
+        85.3
+      ],
+      "net_size_change": [
+        -19,
+        -7
+      ],
+      "endpoint_exchange": [
+        89,
+        135
+      ]
+    },
+    {
+      "recording": "SCN2",
+      "duration_h": [
+        96,
+        96
+      ],
+      "final_persistent_fraction": [
+        60.9,
+        78.5
+      ],
+      "endpoint_shared_fraction": [
+        72.9,
+        87.0
+      ],
+      "net_size_change": [
+        -4,
+        5
+      ],
+      "endpoint_exchange": [
+        59,
+        100
+      ]
+    },
+    {
+      "recording": "SCN3",
+      "duration_h": [
+        96,
+        96
+      ],
+      "final_persistent_fraction": [
+        64.8,
+        76.3
+      ],
+      "endpoint_shared_fraction": [
+        76.7,
+        86.3
+      ],
+      "net_size_change": [
+        -39,
+        -28
+      ],
+      "endpoint_exchange": [
+        46,
+        83
+      ]
+    },
+    {
+      "recording": "SCN4",
+      "duration_h": [
+        96,
+        96
+      ],
+      "final_persistent_fraction": [
+        35.9,
+        46.8
+      ],
+      "endpoint_shared_fraction": [
+        62.0,
+        66.9
+      ],
+      "net_size_change": [
+        -23,
+        -13
+      ],
+      "endpoint_exchange": [
+        85,
+        90
+      ]
+    },
+    {
+      "recording": "SCN5",
+      "duration_h": [
+        96,
+        96
+      ],
+      "final_persistent_fraction": [
+        47.7,
+        61.2
+      ],
+      "endpoint_shared_fraction": [
+        81.3,
+        90.6
+      ],
+      "net_size_change": [
+        21,
+        30
+      ],
+      "endpoint_exchange": [
+        53,
+        69
+      ]
+    }
+  ]
+}

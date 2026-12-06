@@ -1,0 +1,136 @@
+{
+  "software_version": "1.1.0",
+  "python": "3.12.14",
+  "dependencies": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "scn_raw_phase_checks": [
+    {
+      "recording": "SCN1",
+      "raw_member_sha256": "e025d73d71a29e5eccde1eb0dbdde81017f0e192711e0c1c167ff0ada89b327e",
+      "cells": 383,
+      "phase_mask_matches": true,
+      "peak_phase_mask_matches": true,
+      "max_circular_phase_error": 0.0,
+      "max_circular_peak_phase_error": 0.0
+    },
+    {
+      "recording": "SCN2",
+      "raw_member_sha256": "e06c3dd5f159e1ca1e1bec8df6ba611279cabe756eafa2449d3429fdde2aa29d",
+      "cells": 264,
+      "phase_mask_matches": true,
+      "peak_phase_mask_matches": true,
+      "max_circular_phase_error": 0.0,
+      "max_circular_peak_phase_error": 0.0
+    },
+    {
+      "recording": "SCN3",
+      "raw_member_sha256": "d915a84ad1576844232379d7687a98482bb715cd484282116244ae9c27617b88",
+      "cells": 304,
+      "phase_mask_matches": true,
+      "peak_phase_mask_matches": true,
+      "max_circular_phase_error": 0.0,
+      "max_circular_peak_phase_error": 0.0
+    },
+    {
+      "recording": "SCN4",
+      "raw_member_sha256": "68fc53111e2781dfbf0be3558d4b0af74f3e607dab59a769214d817dd533f9b3",
+      "cells": 281,
+      "phase_mask_matches": true,
+      "peak_phase_mask_matches": true,
+      "max_circular_phase_error": 0.0,
+      "max_circular_peak_phase_error": 0.0
+    },
+    {
+      "recording": "SCN5",
+      "raw_member_sha256": "f4a26acdc0a50e6894ccb92d37efe3a3269cf65a0d86e5bb02d0494b63053656",
+      "cells": 228,
+      "phase_mask_matches": true,
+      "peak_phase_mask_matches": true,
+      "max_circular_phase_error": 0.0,
+      "max_circular_peak_phase_error": 0.0
+    }
+  ],
+  "adaptive_selected_pulses": [
+    33,
+    32,
+    32
+  ],
+  "adaptive_pair_eligibility": [
+    {
+      "population": "1",
+      "all_comparisons": "115150",
+      "excluded_BG": "12309",
+      "eligible": "102841",
+      "eligible_percent": "89.31"
+    },
+    {
+      "population": "2",
+      "all_comparisons": "115150",
+      "excluded_BG": "13884",
+      "eligible": "101266",
+      "eligible_percent": "87.94"
+    },
+    {
+      "population": "Both",
+      "all_comparisons": "230300",
+      "excluded_BG": "26193",
+      "eligible": "204107",
+      "eligible_percent": "88.63"
+    }
+  ],
+  "table_2_and_phase_availability": {
+    "table2_cells_verified": 20,
+    "section_4_2_phase_availability_verified": true
+  },
+  "scn_kde_settings": 25,
+  "scn_supplement": {
+    "S2_cohort_rows": 10,
+    "S3_history_agreement_rows": 5,
+    "S4_minimum_overlap_rows": 5,
+    "hourly_links_checked": 480,
+    "continuous_IDs_match_at_two_hours": true,
+    "SCN5_BG_return_to_U_only_cells": 2
+  },
+  "figure_6_from_upstream_coordinates": {
+    "rows": 150,
+    "coordinates_recomputed": true
+  },
+  "figure_6_recomputed_csv_byte_match": true,
+  "figure_comparison": {
+    "dpi": 120,
+    "pixel_identical_dimensions": {
+      "figure1.pdf": [
+        888,
+        426
+      ],
+      "figure2.pdf": [
+        852,
+        588
+      ],
+      "figure3.pdf": [
+        647,
+        188
+      ],
+      "figure4.pdf": [
+        948,
+        678
+      ],
+      "figure5.pdf": [
+        1014,
+        732
+      ],
+      "figure6.pdf": [
+        798,
+        423
+      ],
+      "figureC1.pdf": [
+        870,
+        756
+      ]
+    }
+  },
+  "adaptive_simulation_check": "Run 1 short integration, model times 0 to 2. Full paper analyses use archived study trajectories."
+}

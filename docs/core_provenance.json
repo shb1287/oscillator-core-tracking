@@ -1,0 +1,14 @@
+[
+  {
+    "original": "output/manuscript_nov3_empirical/hierarchy_core.py",
+    "original_sha256": "137b9772aade936081f8f340f0ad9d2e2c45caf5f7716fe876d1ca406beb2798",
+    "export": "src/core.py",
+    "changes": "Portable relative imports and calibration paths; density_tree exports only angle, extrema and _tree. Numerical function bodies unchanged."
+  },
+  {
+    "original": "output/density_structure_stage12_20261031/shared/density_structure.py",
+    "original_sha256": "beb8794fccf34a78c0d7a1f1a70a266ddb156f146507164ece252d4f78871745",
+    "export": "src/density_tree.py",
+    "changes": "Portable relative imports and calibration paths; density_tree exports only angle, extrema and _tree. Numerical function bodies unchanged."
+  }
+]
